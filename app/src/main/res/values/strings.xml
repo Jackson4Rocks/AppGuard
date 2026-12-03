@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AppGuard</string>
-    <string name="accessibility_service_name">AppGuard App Lock</string>
-    <string name="accessibility_service_description">Locks selected apps by detecting when they become active and showing AppGuard authentication.</string>
-    <string name="accessibility_service_intro">AppGuard uses this service only to detect when a protected app opens. It does not read or modify the content of your apps.</string>
+    <string name="monitor_service_description">AppGuard monitors foreground apps via Usage access to lock protected apps. It does not read your screen content.</string>
 </resources>
