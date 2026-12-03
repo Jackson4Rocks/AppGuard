@@ -1,9 +1,5 @@
 # AppGuard 2.0.0 — rebuilt properly
 
-The old folder contained **only APKs, no source code**. This project is a
-clean rebuild of AppGuard (`dev.jackson4rocks.appguard`) with the same
-intended features, actually working end to end.
-
 ## Install
 
 - Release (signed, 1.9 MB): `../AppGuard-v2.0.0-release.apk`
